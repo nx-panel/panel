@@ -293,8 +293,8 @@ See `nx-panel help` for the full command list.
 ## Licence
 
 NX Panel is proprietary software, licensed per installation — see
-[LICENSE](LICENSE). Without one it runs on a **free tier** of 25 users and 1
-node with the full feature set, so everything can be evaluated before buying;
+[LICENSE](LICENSE). Without one it runs on a **free tier** of 50 users and 2
+nodes with the full feature set, so everything can be evaluated before buying;
 a licence caps users and nodes and nothing else. It is bought, renewed,
 upgraded and moved from the panel's own **License** page — the licence
 installs itself, with no key to paste — and is bound to the panel host's
